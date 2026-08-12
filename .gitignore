@@ -13,3 +13,7 @@ data/interim/*
 *.pbix
 .DS_Store
 Thumbs.db
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3

@@ -11,6 +11,7 @@ data/interim/*
 !data/interim/.gitkeep
 
 *.pbix
+!dashboard/ecommerce_analysis_dashboard.pbix
 .DS_Store
 Thumbs.db
 *.db
